@@ -1,0 +1,210 @@
+.parent-div {
+    display: flex;
+    width: 100%; /* this is for the overall width of parent*/
+    padding-left:40px ;
+    padding-right: 40px;
+}
+.parent-div .left-div {
+    width: 50%;
+    padding-top: 40px;
+
+}
+.parent-div .right-div{
+    width: 50%;
+}
+.parent-div .left-div .header-div  {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+}
+.parent-div .left-div .header-div .menu .login {
+    background-color: orange;
+    border: 2px solid orange;
+    color: white;
+    cursor: pointer;
+}
+.parent-div .left-div .header-div .menu .login:hover {
+    background-color: rgb(209, 117, 4);
+}
+.parent-div .left-div .header-div .menu .menuBtn {
+    border: 2px solid rgb(226, 214, 214);
+    cursor: pointer;
+}
+.parent-div .left-div .header-div .menu .menuBtn:hover {
+    background-color: black;
+    color: snow;
+}
+h1 {
+    padding-top: 50px;
+    padding-bottom: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 40px;
+}
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    font-weight: normal;
+    padding-top: 0;
+}
+.sub-menu span {
+    padding: 10px 15px;
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif ;   
+    font-weight: 700;
+}
+.train {
+    margin-top: 50px;
+    margin-right: 40px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 30px;
+   padding: 15px;
+   border-radius: 8px;
+   border: 1px solid #ccc;
+   /* width: fit-content; */
+   background-color: white;
+   font-family: arial, san sans-serif;
+}
+.box {
+    text-align: center;
+    
+}
+.icon {
+    font-size: 24px;
+}
+.title {
+    font-size: 18px;
+    font-weight: bold;
+}
+.subtitle {
+    font-size: 20px;
+    color: gray;
+}
+.route {
+    font-size: 20px;
+    cursor: pointer;
+    color: gray;
+    
+}
+.date {
+    margin-top: 50px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 30px;
+   padding: 15px;
+   border-radius: 8px;
+   border: 1px solid #ccc;
+   width: 100%;
+   background-color: white;
+   font-family: arial, san sans-serif;
+}
+.search-btn {
+  width: 90%;
+  background-color: #28a745; /* green button */
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.search-btn:hover {
+  background-color: #218838;
+}
+
+/* Responsive Design */
+
+.right-div img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+@media (max-width: 992px) {
+
+    .parent-div {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .parent-div .left-div,
+    .parent-div .right-div {
+        width: 100%;
+    }
+
+    .parent-div .left-div .header-div {
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .parent-div .left-div .header-div .menu {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .train, .date {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-right: 0;
+    }
+
+    .search-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 28px;
+        padding-top: 30px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    .sub-menu {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    .sub-menu span {
+        width: 100%;
+        text-align: center;
+        display: block;
+    }
+
+    .train, .date {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .route, .class {
+        transform: rotate(90deg);
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .title h2 {
+        font-size: 18px;
+    }
+
+    .search-btn {
+        font-size: 16px;
+        padding: 12px;
+    }
+}
